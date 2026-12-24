@@ -1,0 +1,40 @@
+name: Refresh profile
+
+# Redraws the panels in assets/ once a day with your latest contributions,
+# and straight away whenever you edit anything in build/.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["build/**"]
+
+permissions:
+  contents: write
+
+concurrency: refresh-profile
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r build/requirements.txt
+      - run: python build/build.py --fetch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if a panel changed
+        run: |
+          git add assets build/contributions.json
+          if git diff --cached --quiet -- assets; then
+            echo "Nothing new today"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile panels"
+          git push

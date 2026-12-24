@@ -1,150 +1,135 @@
 <!--
-  Profile README for santhosh292k
-  Every card below has a -dark and -light version in ./assets and switches with the viewer's GitHub theme.
-  To change a card, edit the text inside its SVG and keep the -dark and -light versions in sync.
+  The panels are drawn by build/build.py. To change their words, edit build/content.json and push:
+  the "Refresh profile" workflow redraws every dark, light and phone version for you.
 -->
 
-<div align="center">
-
+<p>
+<a href="https://santhosh292k.vercel.app">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Santhosh A S: Software Engineer and Full-Stack Developer from India working across full-stack web, AI and RAG systems, and mobile apps.">
+  <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Santhosh A S. Software engineer, full-stack developer, AI engineer and mobile app developer. I build full-stack products, the RAG systems inside them, and the backends that keep them fast. Studying B.Tech CSE at Amrita and B.S. Data Science at IIT Madras, building an AI Study Companion, open to opportunities, graduating August 2027.">
 </picture>
-
-<a href="https://github.com/santhosh292k"><img src="https://komarev.com/ghpvc/?username=santhosh292k&label=profile%20views&color=22d3ee&style=flat-square" alt="Profile views"></a>
-
-</div>
-
-<br>
-
-<!-- ───────────────────────── about ───────────────────────── -->
-<a href="https://santhosh292k.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about-light.svg" width="100%" alt="about.ts: Software Engineer, Full-Stack Developer and AI Engineer based in India; B.Tech CSE at Amrita and B.S. Data Science at IIT Madras; building an AI Study Companion; 3 hackathon wins, 2 finals; open to opportunities."></picture></a>
-
-<br><br>
-
-<!-- ───────────────────────── projects ───────────────────────── -->
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-projects-dark.svg">
-    <img src="./assets/header-projects-light.svg" width="100%" alt="Featured projects">
-  </picture>
-
-<p align="center">
-  <a href="https://github.com/Growgle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-growgle-dark.svg"><img src="./assets/project-growgle-light.svg" width="48.5%" alt="Growgle: personalized career and skills advisor using Gemini, Gemma and a RAG pipeline"></picture></a>
-  <a href="https://github.com/santhosh292k"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-veritas-dark.svg"><img src="./assets/project-veritas-light.svg" width="48.5%" alt="Veritas: unified multimodal forensic AI with 99.26% leave-one-generator-out deepfake detection and legal RAG"></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Santhosh292K/Federated-Social-Networking-Backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-federated-dark.svg"><img src="./assets/project-federated-light.svg" width="48.5%" alt="Federated Social: federated social networking backend with signed federation, Docker and toxic-bert moderation"></picture></a>
-  <a href="https://github.com/santhosh292k?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-explore-dark.svg"><img src="./assets/project-explore-light.svg" width="48.5%" alt="Explore all repositories on GitHub"></picture></a>
+</a>
 </p>
 
 <p align="center">
-  <sub>Growgle is live at <a href="https://growgle.vercel.app">growgle.vercel.app</a></sub>
+  <a href="https://santhosh292k.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-portfolio-dark.svg"><img src="./assets/button-portfolio-light.svg" height="42" alt="Portfolio"></picture></a>
+  <a href="mailto:santhosh292k@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-email-dark.svg"><img src="./assets/button-email-light.svg" height="42" alt="Email me"></picture></a>
+  <!-- Buttons for these are ready. Put in your links, then move the two lines below out of this comment.
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-linkedin-dark.svg"><img src="./assets/button-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+  <a href="https://YOUR-RESUME-LINK"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-resume-dark.svg"><img src="./assets/button-resume-light.svg" height="42" alt="Resume"></picture></a>
+  -->
 </p>
 
-<br>
+## Experience and education
 
-<!-- ───────────────────────── experience + education ───────────────────────── -->
+<p>
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
-    <img src="./assets/timeline-light.svg" width="100%" alt="Timeline: SDE Intern at Inquinion (Nov 2025 to Apr 2026); B.S. Data Science and Applications at IIT Madras (May 2024 to present); B.Tech CSE at Amrita Vishwa Vidyapeetham (Aug 2023 to Aug 2027).">
-  </picture>
-
-<br><br>
-
-<!-- ───────────────────────── stack ───────────────────────── -->
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <img src="./assets/stack-light.svg" width="100%" alt="Stack. Languages: Python, TypeScript, JavaScript, Java, C++, C. Frontend and mobile: React.js, Next.js, Vue.js, Tailwind CSS, React Native, Flutter. Backend: FastAPI, Node.js, Express.js, Flask, REST API design. AI/ML: RAG, LangChain, LangGraph, FAISS, Qdrant. Databases: PostgreSQL, MySQL, MongoDB, Firebase, SQLite. Tools: Docker, Nginx, Linux, Git, GitHub, Postman.">
-  </picture>
-
-<br><br>
-
-<!-- ───────────────────────── achievements ───────────────────────── -->
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg">
-    <img src="./assets/achievements-light.svg" width="100%" alt="Achievements: 1st at Build2Break 2026 (100+ teams), 1st at Anokha Techfair 2026 (150+ teams), 1st at DevX Code:Create:Conquer (120+ teams); finalist at AI-Verse 2026 (top 5 of 200+) and Kriya Ideathon 2025.">
-  </picture>
-
-<br><br>
-
-<!-- ───────────────────────── activity (live cards, served by public APIs) ───────────────────────── -->
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity-dark.svg">
-    <img src="./assets/header-activity-light.svg" width="100%" alt="GitHub activity">
-  </picture>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=santhosh292k&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=0B1220&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=22D3EE">
-    <img src="https://github-readme-stats.vercel.app/api?username=santhosh292k&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=FFFFFF&title_color=6D28D9&icon_color=0891B2&text_color=334155&ring_color=0891B2" width="48.5%" alt="GitHub stats for santhosh292k">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=santhosh292k&hide_border=true&border_radius=16&background=0B1220&stroke=1E293B&ring=22D3EE&fire=A78BFA&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8">
-    <img src="https://streak-stats.demolab.com/?user=santhosh292k&hide_border=true&border_radius=16&background=FFFFFF&stroke=E2E8F0&ring=0891B2&fire=6D28D9&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0891B2&sideLabels=334155&dates=64748B" width="48.5%" alt="Contribution streak for santhosh292k">
-  </picture>
+  <source media="(max-width: 600px)" srcset="./assets/experience-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
+  <img src="./assets/experience-light.svg" width="100%" alt="SDE Intern at Inquinion, November 2025 to April 2026, remote: built a cross-platform learning app in React Native and FastAPI for 500+ users, then cut average API latency by 30%. Timeline: B.Tech Computer Science and Engineering at Amrita Vishwa Vidyapeetham, August 2023 to August 2027; B.S. Data Science and Applications at IIT Madras, May 2024 to present.">
+</picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=santhosh292k&bg_color=0B1220&color=94A3B8&title_color=A78BFA&line=22D3EE&point=A78BFA&area=true&area_color=22D3EE&hide_border=true&radius=16">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh292k&bg_color=FFFFFF&color=64748B&title_color=6D28D9&line=0891B2&point=6D28D9&area=true&area_color=0891B2&hide_border=true&radius=16" width="100%" alt="Contribution activity graph for santhosh292k">
-  </picture>
-</p>
+## Projects
 
-<!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/santhosh292k/santhosh292k/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/santhosh292k/santhosh292k/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
-  </picture>
-</p>
-
-<br>
-
-<!-- ───────────────────────── connect ───────────────────────── -->
+<p>
+<a href="https://growgle.vercel.app">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-connect-dark.svg">
-    <img src="./assets/header-connect-light.svg" width="100%" alt="Connect">
-  </picture>
-
-<p align="center">
-  <a href="https://santhosh292k.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" width="31.5%" alt="Portfolio: santhosh292k.vercel.app"></picture></a>
-  <a href="https://github.com/santhosh292k"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" width="31.5%" alt="GitHub: @santhosh292k"></picture></a>
-  <a href="mailto:santhosh292k@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img src="./assets/btn-email-light.svg" width="31.5%" alt="Email: santhosh292k@gmail.com"></picture></a>
+  <source media="(max-width: 600px)" srcset="./assets/growgle-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/growgle-dark.svg">
+  <img src="./assets/growgle-light.svg" width="100%" alt="Growgle, an AI career and skills advisor. A question goes to dense search on Vertex AI and keyword search with TF-IDF, rank fusion merges both, and Gemini writes the answer. 4.7M-token vector database.">
+</picture>
+</a>
 </p>
 
+[Open Growgle](https://growgle.vercel.app) or [read the code](https://github.com/Growgle).
+
+<p>
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-    <img src="./assets/footer-light.svg" width="100%" alt="Thanks for visiting. Open to opportunities.">
-  </picture>
+  <source media="(max-width: 600px)" srcset="./assets/veritas-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/veritas-dark.svg">
+  <img src="./assets/veritas-light.svg" width="100%" alt="Veritas, forensic AI for images, legal questions and courtroom video. 99.26% deepfake accuracy on image generators it never saw in training, a ten-stage legal RAG that cites statutes, and video RAG that flags testimony that changed.">
+</picture>
+</p>
+
+<p>
+<a href="https://github.com/Santhosh292K/Federated-Social-Networking-Backend">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/federated-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/federated-dark.svg">
+  <img src="./assets/federated-light.svg" width="100%" alt="Federated Social, a social network backend with no central server. Server A signs each message with Ed25519, server B verifies it before delivery, and unsigned requests are refused with a 401. New posts pass through toxic-bert moderation.">
+</picture>
+</a>
+</p>
+
+[Read the Federated Social code](https://github.com/Santhosh292K/Federated-Social-Networking-Backend).
+
+## Stack
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Clients: React.js, Next.js, Vue.js, Tailwind CSS, React Native, Flutter. APIs: FastAPI, Node.js, Express.js, Flask, REST API design. AI: RAG, LangChain, LangGraph, FAISS, Qdrant. Data: PostgreSQL, MySQL, MongoDB, Firebase, SQLite. Written in Python, TypeScript, JavaScript, Java, C++ and C. Shipped with Docker, Nginx, Linux, Git, GitHub and Postman.">
+</picture>
+</p>
+
+## Hackathons
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hackathons-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hackathons-dark.svg">
+  <img src="./assets/hackathons-light.svg" width="100%" alt="First of 100+ teams at Build2Break 2026, first of 150+ teams at Anokha Techfair 2026, first of 120+ teams at DevX Code:Create:Conquer. Top 5 of 200+ teams at AI-Verse 2026 and finalist at Kriya Ideathon 2025.">
+</picture>
+</p>
+
+## Activity
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" width="100%" alt="The last year of GitHub contributions drawn as a skyline, with total contributions, active days, longest streak and busiest day. Updated daily.">
+</picture>
+</p>
+
+## Contact
+
+The quickest way to reach me is [santhosh292k@gmail.com](mailto:santhosh292k@gmail.com).
 
 <details>
-<summary><b>Plain-text version</b> <sub>(mobile, screen readers, search)</sub></summary>
+<summary>Everything above as plain text</summary>
 
 <br>
 
-**Santhosh A S** · Software Engineer · Full-Stack Developer · AI Engineer · India
-Open to opportunities: [santhosh292k@gmail.com](mailto:santhosh292k@gmail.com)
-
-**Now:** building an AI Study Companion
+**Santhosh A S**, software engineer in India. Full-stack web, AI and RAG systems, mobile apps. Open to opportunities.
 
 **Experience**
-- **SDE Intern, [Inquinion](http://inquinion.com)** (Nov 2025 – Apr 2026, remote): built a cross-platform learning app (React Native + FastAPI) for 500+ users; cut average API latency by 30% across AI-driven learning workflows.
+- **SDE Intern, [Inquinion](http://inquinion.com)**, November 2025 to April 2026, remote. Built a cross-platform learning app (React Native and FastAPI) for 500+ users. Cut average API latency by 30% across AI-driven learning workflows.
 
 **Education**
-- B.S. Data Science and Applications, IIT Madras (May 2024 – present)
-- B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham, Coimbatore (Aug 2023 – Aug 2027)
+- **B.Tech Computer Science and Engineering**, Amrita Vishwa Vidyapeetham, Coimbatore, August 2023 to August 2027. Data structures and algorithms, DBMS, OOP, distributed systems.
+- **B.S. Data Science and Applications**, IIT Madras, May 2024 to present. Probability and statistics, machine learning, data science, programming.
 
 **Projects**
-- **[Growgle](https://growgle.vercel.app)**: AI career and skills advisor; RAG over a vector DB with Gemini and Gemma, hybrid semantic search, cloud-native ingestion pipeline. ([code](https://github.com/Growgle))
-- **Veritas**: multimodal forensic AI; deepfake detector cascade at 99.26% leave-one-generator-out accuracy, 10-stage legal RAG with statute citations, video RAG that flags changed testimony.
-- **[Federated Social](https://github.com/Santhosh292K/Federated-Social-Networking-Backend)**: federated social backend with cryptographic signing, Dockerized services and toxic-bert moderation.
+- **[Growgle](https://growgle.vercel.app)** ([code](https://github.com/Growgle)): AI career and skills advisor. RAG over a 4.7M-token vector database with Gemini and Gemma, hybrid dense and TF-IDF search with rank fusion, cloud-native ingestion of jobs, courses and reports. Team project.
+- **Veritas**: multimodal forensic AI. A deepfake cascade of three CLIP and ResNet detectors with a gradient-boosted meta-model reaches 99.26% leave-one-generator-out accuracy. A ten-stage legal RAG (BM25, dense retrieval, knowledge graph) cites statutes, and video RAG flags testimony that changed.
+- **[Federated Social](https://github.com/Santhosh292K/Federated-Social-Networking-Backend)**: federated social network backend in Go. Ed25519 HTTP signatures, trusted-server handshake, Dockerized services, toxic-bert moderation served by FastAPI. Team project.
 
-**Stack:** Python, TypeScript, JavaScript, Java, C++, C · React.js, Next.js, Vue.js, Tailwind CSS, React Native, Flutter · FastAPI, Node.js, Express.js, Flask · RAG, LangChain, LangGraph, FAISS, Qdrant · PostgreSQL, MySQL, MongoDB, Firebase, SQLite · Docker, Nginx, Linux, Git, Postman
+**Stack**
+- Languages: Python, TypeScript, JavaScript, Java, C++, C
+- Frontend and mobile: React.js, Next.js, Vue.js, Tailwind CSS, React Native, Flutter
+- Backend: FastAPI, Node.js, Express.js, Flask, REST API design
+- AI: RAG, LangChain, LangGraph, FAISS, Qdrant
+- Databases: PostgreSQL, MySQL, MongoDB, Firebase, SQLite
+- Tools: Docker, Nginx, Linux, Git, GitHub, Postman
 
-**Achievements:** 1st at Build2Break 2026 (100+ teams), Anokha Techfair 2026 (150+ teams) and DevX Code:Create:Conquer (120+ teams) · finalist at AI-Verse 2026 (top 5 of 200+) and Kriya Ideathon 2025 · also competed in Google GenAI Hackathon, Google Agentic AI Hackathon, Walmart Sparkathon and Smart India Hackathon 2024
-
-**Links:** [portfolio](https://santhosh292k.vercel.app) · [GitHub](https://github.com/santhosh292k) · [email](mailto:santhosh292k@gmail.com)
+**Hackathons**
+- First place: Build2Break 2026 (100+ teams), Anokha Techfair 2026 (150+ teams), DevX Code:Create:Conquer (120+ teams)
+- Finalist: AI-Verse 2026 (top 5 of 200+), Kriya Ideathon 2025
+- Also competed: Google GenAI Hackathon, Google Agentic AI Hackathon, Walmart Sparkathon, Smart India Hackathon 2024
 
 </details>

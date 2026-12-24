@@ -1,0 +1,62 @@
+{
+  "username": "santhosh292k",
+  "name": "Santhosh A S",
+  "roles": ["Software engineer", "Full-stack developer", "AI engineer", "Mobile app developer"],
+  "summary": "I build full-stack products, the RAG systems inside them, and the backends that keep them fast.",
+  "facts": [
+    ["Studying", "B.Tech CSE at Amrita, B.S. Data Science at IIT Madras"],
+    ["Building", "AI Study Companion"],
+    ["Status", "Open to opportunities, graduating August 2027"]
+  ],
+  "experience": {
+    "title": "SDE Intern, Inquinion",
+    "when": "November 2025 to April 2026, remote",
+    "body": "Built a cross-platform learning app in React Native and FastAPI for 500+ users, then cut average API latency by 30% across its AI-driven learning workflows.",
+    "latency_cut_percent": 30
+  },
+  "timeline": [
+    {"label": "B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham", "short": "B.Tech CSE, Amrita Vishwa Vidyapeetham", "from": "2023-08", "to": "2027-08"},
+    {"label": "B.S. Data Science and Applications, IIT Madras", "short": "B.S. Data Science, IIT Madras", "from": "2024-05", "to": null},
+    {"label": "SDE Intern, Inquinion", "short": "SDE Intern, Inquinion", "from": "2025-11", "to": "2026-04"}
+  ],
+  "growgle": {
+    "title": "Growgle",
+    "body": "An AI career and skills advisor. Each question runs a hybrid search over jobs, courses and reports before Gemini answers it.",
+    "notes": ["4.7M-token vector database", "Next.js, Flask, BigQuery, Vertex AI", "Team project, live on the web"]
+  },
+  "veritas": {
+    "title": "Veritas",
+    "body": "Forensic AI for images, legal questions and courtroom video.",
+    "figure": "99.26%",
+    "figure_note": "deepfake accuracy on image generators it never saw in training"
+  },
+  "federated": {
+    "title": "Federated Social",
+    "body": "A social network backend with no central server. Independent servers exchange signed messages, and anything unsigned is refused.",
+    "notes": ["Go services in Docker", "HTTP signatures with Ed25519 keys", "toxic-bert moderation in FastAPI", "Team project"]
+  },
+  "stack": {
+    "columns": [
+      ["Clients", ["React.js", "Next.js", "Vue.js", "Tailwind CSS", "React Native", "Flutter"]],
+      ["APIs", ["FastAPI", "Node.js", "Express.js", "Flask", "REST API design"]],
+      ["AI", ["RAG", "LangChain", "LangGraph", "FAISS", "Qdrant"]],
+      ["Data", ["PostgreSQL", "MySQL", "MongoDB", "Firebase", "SQLite"]]
+    ],
+    "routes": [[4, 0, 2, 0], [1, 1, 1, 2], [5, 3, 3, 3], [0, 2, 0, 1], [2, 4, 4, 4]],
+    "base": [
+      ["Written in", ["Python", "TypeScript", "JavaScript", "Java", "C++", "C"]],
+      ["Shipped with", ["Docker", "Nginx", "Linux", "Git", "GitHub", "Postman"]]
+    ]
+  },
+  "hackathons": {
+    "wins": [["Build2Break 2026", 100], ["Anokha Techfair 2026", 150], ["DevX Code:Create:Conquer", 120]],
+    "finals": [["AI-Verse 2026", "Top 5 of 200+ teams", 200, 5], ["Kriya Ideathon 2025", "Finalist", 0, 0]],
+    "also": "Also competed in Google GenAI, Google Agentic AI, Walmart Sparkathon and Smart India Hackathon 2024."
+  },
+  "buttons": [
+    ["portfolio", "Portfolio"],
+    ["email", "Email me"],
+    ["linkedin", "LinkedIn"],
+    ["resume", "Resume"]
+  ]
+}
